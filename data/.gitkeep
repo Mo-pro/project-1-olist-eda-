@@ -1,0 +1,3 @@
+# This file just keeps the empty data/ folder in git.
+# Put the downloaded Olist CSVs in this folder. They are gitignored on purpose
+# (raw data doesn't belong in a code repo — anyone can re-download it from Kaggle).

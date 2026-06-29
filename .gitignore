@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — don't commit large/raw data to git; keep it local
+data/*
+!data/.gitkeep
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
